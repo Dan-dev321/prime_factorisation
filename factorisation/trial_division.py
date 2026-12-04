@@ -19,7 +19,7 @@ def trial_division(n):
         while n % d == 0:
             factors.append(d)
             n //= d
-        d += 2
+        d += 4
     if n > 1:  # nothing <= sqrt(n) divides it, so it is prime
         factors.append(n)
     return factors
