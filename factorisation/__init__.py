@@ -7,7 +7,7 @@ To add a method: write it in its own module, then register it in METHODS.
 The tests and the benchmark pick it up automatically.
 """
 
-from . import original, pollard_rho, sieve, trial_division
+from . import fermat, original, pollard_rho, sieve, trial_division
 
 METHODS = {
     "original": original.factorise,
@@ -15,4 +15,5 @@ METHODS = {
     "wheel": trial_division.wheel,
     "sieve": sieve.factorise,
     "pollard_rho": pollard_rho.factorise,
+    "fermat": fermat.factorise,
 }
