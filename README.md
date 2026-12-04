@@ -42,3 +42,5 @@ python benchmark.py --methods trial_division pollard_rho --max-digits 40 --budge
 1. Write it in a new module in `factorisation/`. It should take `n` and return a sorted list of its prime factors.
 2. Register it in `METHODS` in `factorisation/__init__.py`.
 3. Run `python -m pytest`. The tests check every registered method automatically.
+
+Test sentence for learning Github
