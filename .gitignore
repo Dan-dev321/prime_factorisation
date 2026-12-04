@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Benchmark output (regenerate with: python benchmark.py)
+results/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
