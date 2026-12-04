@@ -14,6 +14,7 @@ Several ways of factorising an integer into primes, and a benchmark that times t
 | `wheel` | As above but only test 6k ± 1 | O(√n), ~⅓ fewer divisions |
 | `sieve` | Sieve of Eratosthenes up to √n, then divide by those primes | O(√n log log n), needs √n memory |
 | `pollard_rho` | Miller–Rabin primality test + Pollard's rho (Brent) to split composites | ~O(n^¼) expected |
+| `fermat` | Write n = a² − b² = (a − b)(a + b), stepping a up from √n | Fast when n = p·q with p ≈ q; O(n) worst case |
 
 ## Reading the plot
 
