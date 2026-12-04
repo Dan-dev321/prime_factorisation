@@ -1,4 +1,5 @@
 # Prime factorisation
+![tests](https://github.com/Dan-dev321/prime-factorisation/actions/workflows/tests.yml/badge.svg)
 
 Several ways of factorising an integer into primes, and a benchmark that times them against each other as n grows.
 
